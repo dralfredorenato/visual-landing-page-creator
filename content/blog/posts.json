@@ -101,5 +101,20 @@
       "titulo": "Dor no calcanhar ao pisar: avaliação em Porto Alegre",
       "url": "/dor-no-calcanhar/"
     }
+  },
+  {
+    "slug": "celular-dor-nas-costas-e-no-pescoco",
+    "titulo": "Celular e dor nas costas e no pescoço: o que a ciência mostra",
+    "descricao": "Muitas horas no celular podem estar ligadas a dor nas costas, no pescoço e de cabeça. Veja o que um estudo recente mostra e o que fazer no dia a dia.",
+    "resumo": "Um estudo com quase 14 mil adultos associou 4 horas ou mais de celular por dia a mais dor nas costas e de cabeça. Entenda o que isso significa e como cuidar da coluna.",
+    "categoria": "Coluna",
+    "data": "2026-12-22",
+    "autor": "alfredo",
+    "whatsTexto": "Olá, li o artigo sobre celular e dor nas costas e quero agendar uma avaliação",
+    "ctaTitulo": "O pescoço ou as costas doem no fim do dia?",
+    "paginaRelacionada": {
+      "titulo": "Dor na coluna: avaliação em Porto Alegre",
+      "url": "/dor-na-coluna/"
+    }
   }
 ]
